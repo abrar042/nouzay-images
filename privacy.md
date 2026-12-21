@@ -1,0 +1,1 @@
+Nouzay Studio Poster: Privacy Policy. This app is used only by Nouzay Studio to publish its own content to its own Facebook Page and Instagram account. It does not collect, store or share any other people’s personal data. For questions or data deletion requests, contact: YOUR_EMAIL
